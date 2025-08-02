@@ -7,7 +7,7 @@
 > Streamlit 기반 UI를 통해 번역 결과를 손쉽게 비교·수정할 수 있습니다.
 <br>
 
-<img width="1742" height="746" alt="image" src="https://github.com/user-attachments/assets/b9c28124-c878-4c7a-9195-58664d30f5e0" />
+<img width="2846" height="1212" alt="image" src="https://github.com/user-attachments/assets/148ee5e7-f1b8-494d-8e21-26dbdaba0cd3" />
 
 
 
@@ -68,7 +68,9 @@ streamlit run translator.py
 
 용어 사전(glossary) 에 존재하는 단어는 파란색과 bold 로 표시됩니다.
 
-<img width="1742" height="746" alt="image" src="https://github.com/user-attachments/assets/1fe140ad-62e5-46f9-b6bd-c0934bca8268" />
+<img width="2846" height="1212" alt="image" src="https://github.com/user-attachments/assets/148ee5e7-f1b8-494d-8e21-26dbdaba0cd3" />
+
+
 <br>
 
 번역이 모두 완료된 후 결과는 `./mt/models_ko.md` 파일에 저장됩니다.
@@ -78,14 +80,14 @@ streamlit run translator.py
 
 `수정` 버튼을 클릭하면 번역 결과를 수정할 수 있습니다.
 
-<img width="1742" height="746" alt="image" src="https://github.com/user-attachments/assets/1d54832e-10e8-4530-a351-4181a43af32c" />
+<img width="2846" height="1212" alt="image" src="https://github.com/user-attachments/assets/b16b5c26-40c4-458b-81f5-43d06cc2a68b" />
+
 <br>
 <br>
 
 수정을 마치면 `완료` 버튼을 클릭해 수정한 결과를 임시 저장합니다.
 
-<img width="1742" height="746" alt="image" src="https://github.com/user-attachments/assets/4cc42934-bf0b-42df-98a1-667f54b72c43" />
-
+<img width="2846" height="1212" alt="image" src="https://github.com/user-attachments/assets/54931016-b1e8-4a26-99be-f6d8da26d8c5" />
 
 
 ### 4. 번역 및 수정 결과 저장

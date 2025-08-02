@@ -61,11 +61,11 @@ with st.sidebar:
     )  
 
     st.subheader("파일 경로")
-    source_path = st.text_input("원본 문서", value="./source_docs/models.md")
+    source_path = st.text_input("원본 문서", value="./source_docs/chat_extras.md")
     prompt_path = st.text_input("프롬프트 템플릿", value="./prompts/nmt.yaml")
     glossary_path = st.text_input("단어사전", value="./glossary/glossary.json")
-    mt_path = st.text_input("번역 결과 저장 경로", value="./mt/models_ko.md")
-    mtpe_path = st.text_input("번역 수정 결과 저장 경로", value="./mtpe/models_ko.md")
+    mt_path = st.text_input("번역 결과 저장 경로", value="./mt/chat_extras.md")
+    mtpe_path = st.text_input("번역 수정 결과 저장 경로", value="./mtpe/chat_extras.md")
 
     if st.button("번역 시작", type="primary"):
         st.session_state.show_progress_view = True
