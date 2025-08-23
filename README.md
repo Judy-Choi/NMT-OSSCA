@@ -1,4 +1,4 @@
-# 🤗 AI 기술 문서 번역기
+# 🤗 AI 기술 문서 번역기 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Judy-Choi/NMT-OSSCA)
 
 > LLM API와 용어 사전(glossary)을 활용해 영어 AI 기술 문서를 정확하게 번역합니다.
 >
